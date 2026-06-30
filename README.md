@@ -2,17 +2,18 @@
 
 ## 📌 Project Overview
 
-Smart Lender is a Machine Learning-based web application that predicts whether a loan applicant is eligible for loan approval. The application helps financial institutions make faster and more accurate loan approval decisions using classification algorithms.
+Smart Lender is a Machine Learning-based web application that predicts whether a loan applicant is eligible for a loan based on applicant details such as income, education, employment status, loan amount, credit history, and property area.
+
+The application is developed using **Python, Flask, Scikit-learn, HTML, and CSS**. A Random Forest Classifier is used to predict loan approval with an accuracy of approximately **77.24%**.
 
 ---
 
 ## 🎯 Objectives
 
 - Predict loan eligibility using Machine Learning.
-- Perform data preprocessing and visualization.
-- Compare multiple classification algorithms.
-- Deploy the best model using Flask.
-- Provide an easy-to-use web interface.
+- Reduce manual loan verification.
+- Provide quick and reliable loan approval predictions.
+- Create a user-friendly web interface for users.
 
 ---
 
@@ -20,20 +21,142 @@ Smart Lender is a Machine Learning-based web application that predicts whether a
 
 - Python
 - Flask
-- NumPy
 - Pandas
-- Matplotlib
-- Seaborn
+- NumPy
 - Scikit-learn
 - XGBoost
-- HTML
-- CSS
+- Matplotlib
+- Seaborn
+- HTML5
+- CSS3
+- Joblib
 
 ---
 
-## 📂 Dataset Features
+## 📂 Project Structure
 
-The dataset contains the following attributes:
+```text
+Smart_Lender/
+│
+├── app.py                  # Flask application
+├── train_model.py          # Model training script
+├── model.pkl               # Trained Random Forest model
+├── scaler.pkl              # Saved StandardScaler
+├── requirements.txt        # Python dependencies
+├── README.md               # Project documentation
+│
+├── data/
+│   └── loan_prediction.csv
+│
+├── templates/
+│   ├── home.html
+│   ├── index.html
+│   └── result.html
+│
+├── static/
+│   └── style.css
+```
+
+---
+
+## ✨ Features
+
+- Home page with project introduction
+- Loan eligibility prediction using Machine Learning
+- User-friendly loan application form
+- Automatic data preprocessing
+- Feature scaling using StandardScaler
+- Random Forest Classifier
+- Displays Loan Approved or Loan Rejected
+- Shows loan approval probability (%)
+- Animated progress bar
+- Responsive and modern UI
+- Flask-based web application
+
+---
+
+## 📊 Machine Learning Workflow
+
+1. Dataset Collection
+2. Data Exploration
+3. Data Preprocessing
+4. Handling Missing Values
+5. Feature Encoding
+6. Feature Scaling
+7. Train-Test Split
+8. Model Training
+9. Model Evaluation
+10. Model Saving
+11. Flask Web Application
+
+---
+
+## 📈 Models Compared
+
+| Model | Accuracy |
+|--------|----------|
+| Decision Tree | 71.54% |
+| KNN | 74.80% |
+| XGBoost | 75.61% |
+| Random Forest | **77.24%** |
+
+**Best Model:** Random Forest Classifier
+
+---
+
+## ⚙ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/potturinagavydehi/Smart_Lender.git
+```
+
+Move into the project directory
+
+```bash
+cd Smart_Lender
+```
+
+Install the required packages
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the Flask application
+
+```bash
+python app.py
+```
+
+Open your browser and visit
+
+```text
+http://127.0.0.1:5000
+```
+
+---
+
+## 🚀 Application Flow
+
+```
+Home Page
+      ↓
+Loan Application Form
+      ↓
+Enter Applicant Details
+      ↓
+Predict Loan Eligibility
+      ↓
+Prediction Result
+      ↓
+Approval Probability (%)
+```
+
+---
+
+## 📋 Input Features
 
 - Gender
 - Married
@@ -46,138 +169,46 @@ The dataset contains the following attributes:
 - Loan Amount Term
 - Credit History
 - Property Area
-- Loan Status
 
 ---
 
-## 📊 Machine Learning Models Used
+## 📤 Output
 
-- Decision Tree Classifier
-- Random Forest Classifier
-- K-Nearest Neighbors (KNN)
-- XGBoost Classifier
+The application predicts:
 
----
-
-## 🏆 Model Performance
-
-| Model | Accuracy |
-|--------|-----------|
-| Decision Tree | 71.54% |
-| Random Forest | 77.24% |
-| KNN | 74.80% |
-| XGBoost | 75.61% |
-
-**Best Model:** Random Forest
+- Loan Approved / Loan Rejected
+- Loan Approval Probability (%)
 
 ---
 
-## 📁 Project Structure
+## 📚 Dataset
 
-```
-Smart_Lender/
-│
-├── app.py
-├── train_model.py
-├── model.pkl
-├── scaler.pkl
-├── requirements.txt
-├── README.md
-│
-├── data/
-│   └── loan_prediction.csv
-│
-├── static/
-│   └── style.css
-│
-├── templates/
-│   ├── index.html
-│   └── result.html
-```
+Dataset Name:
+
+**Loan Prediction Dataset**
+
+Number of Records:
+
+- 614 rows
+
+Number of Features:
+
+- 13 columns
+
+Target Variable:
+
+- Loan_Status
 
 ---
 
-## ⚙️ Installation
+## 👩‍💻 Developed By
 
-Clone the repository
+**Potturi Naga Vydehi**
 
-```
-git clone <repository_url>
-```
-
-Move into the project folder
-
-```
-cd Smart_Lender
-```
-
-Install dependencies
-
-```
-pip install -r requirements.txt
-```
-
-Run the training script
-
-```
-python train_model.py
-```
-
-Run the Flask application
-
-```
-python app.py
-```
-
-Open your browser
-
-```
-http://127.0.0.1:5000
-```
-
----
-
-## ✨ Features
-
-- Data Visualization
-- Data Preprocessing
-- Feature Encoding
-- Feature Scaling
-- Model Comparison
-- Loan Eligibility Prediction
-- Responsive Flask Web Application
-
----
-
-## 📷 Application Screenshots
-
-- Home Page
-- Loan Application Form
-- Loan Approved Result
-- Loan Rejected Result
-
----
-
-## 👨‍💻 Team Members
-
-- Jala Rahul Kumar (Team Lead)
-- Brundha Madiraju
-- Reddamma Katadasari
-- Venkata Poojitha Peddi Boina
-- Potturi Naga Vydehi
-
----
-
-## 📌 Future Enhancements
-
-- User Authentication
-- Database Integration
-- Cloud Deployment
-- Email Notification
-- PDF Report Generation
+Artificial Intelligence & Machine Learning Project
 
 ---
 
 ## 📄 License
 
-This project is developed for educational purposes.
+This project is developed for educational and learning purposes.
