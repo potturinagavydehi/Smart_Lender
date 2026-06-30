@@ -1,7 +1,10 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Prediction Result</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Prediction Result</title>
+
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 
@@ -15,10 +18,28 @@
 
     <h3>{{ prediction }}</h3>
 
+    <h4>Approval Probability</h4>
+
+    <div class="progress-bar">
+
+        <div class="progress" style="width: {{ probability }}%;">
+
+            {{ probability }}%
+
+        </div>
+
+    </div>
+
     <br>
 
+    <a href="/form">
+        <button>🔄 Predict Another Loan</button>
+    </a>
+
+    <br><br>
+
     <a href="/">
-        <button>🏠 Back to Home</button>
+        <button class="home-btn2">🏠 Back to Home</button>
     </a>
 
 </div>
